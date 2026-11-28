@@ -1,0 +1,28 @@
+[
+  {
+    "file": "cut-v1-landscape.mp4",
+    "width": 960,
+    "height": 540,
+    "durationMs": 16000,
+    "fps": 30,
+    "frameAt12000": 360,
+    "target": {
+      "x": 0.6,
+      "y": 0.4
+    },
+    "sha256": "9f630fadf8ac5c45b9a17a1b028c1564533ac2629ee841ad28753c8bd183ffb4"
+  },
+  {
+    "file": "cut-v2-portrait.mp4",
+    "width": 540,
+    "height": 960,
+    "durationMs": 16000,
+    "fps": 30,
+    "frameAt12000": 360,
+    "target": {
+      "x": 0.3,
+      "y": 0.62
+    },
+    "sha256": "07b13732574a26de2617ad4a9f27491b14df67e267a83051098823041e4a84df"
+  }
+]

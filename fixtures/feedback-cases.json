@@ -1,0 +1,395 @@
+{
+  "durationMs": 16000,
+  "cases": [
+    {
+      "name": "five tools on frame 360",
+      "result": "accept",
+      "body": {
+        "expectedStateRev": 1,
+        "timestampMs": 12000,
+        "message": "Move the badge left.",
+        "annotation": {
+          "schemaVersion": 1,
+          "shapes": [
+            {
+              "type": "arrow",
+              "id": "00000000-0000-4000-8000-000000000001",
+              "stroke": "#20B293",
+              "strokeWidth": 0.006,
+              "opacity": 1,
+              "from": {
+                "x": 0.2,
+                "y": 0.8
+              },
+              "to": {
+                "x": 0.6,
+                "y": 0.4
+              }
+            },
+            {
+              "type": "rectangle",
+              "id": "00000000-0000-4000-8000-000000000002",
+              "stroke": "#20B293",
+              "strokeWidth": 0.006,
+              "opacity": 1,
+              "x": 0.5,
+              "y": 0.3,
+              "width": 0.2,
+              "height": 0.2
+            },
+            {
+              "type": "ellipse",
+              "id": "00000000-0000-4000-8000-000000000003",
+              "stroke": "#20B293",
+              "strokeWidth": 0.006,
+              "opacity": 1,
+              "centerX": 0.6,
+              "centerY": 0.4,
+              "radiusX": 0.1,
+              "radiusY": 0.12
+            },
+            {
+              "type": "line",
+              "id": "00000000-0000-4000-8000-000000000004",
+              "stroke": "#20B293",
+              "strokeWidth": 0.006,
+              "opacity": 1,
+              "from": {
+                "x": 0.1,
+                "y": 0.1
+              },
+              "to": {
+                "x": 0.2,
+                "y": 0.2
+              }
+            },
+            {
+              "type": "pen",
+              "id": "00000000-0000-4000-8000-000000000005",
+              "stroke": "#20B293",
+              "strokeWidth": 0.006,
+              "opacity": 1,
+              "points": [
+                {
+                  "x": 0.1,
+                  "y": 0.1
+                },
+                {
+                  "x": 0.11,
+                  "y": 0.12
+                },
+                {
+                  "x": 0.14,
+                  "y": 0.11
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "drawing only",
+      "result": "accept",
+      "body": {
+        "expectedStateRev": 1,
+        "timestampMs": 0,
+        "message": "",
+        "annotation": {
+          "schemaVersion": 1,
+          "shapes": [
+            {
+              "type": "ellipse",
+              "id": "00000000-0000-4000-8000-000000000003",
+              "stroke": "#20B293",
+              "strokeWidth": 0.006,
+              "opacity": 1,
+              "centerX": 0.6,
+              "centerY": 0.4,
+              "radiusX": 0.1,
+              "radiusY": 0.12
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "untimed text",
+      "result": "accept",
+      "body": {
+        "expectedStateRev": 1,
+        "timestampMs": null,
+        "message": "Use the second music track.",
+        "annotation": {
+          "schemaVersion": 1,
+          "shapes": []
+        }
+      }
+    },
+    {
+      "name": "beyond known duration",
+      "result": "semantic_reject",
+      "body": {
+        "expectedStateRev": 1,
+        "timestampMs": 16001,
+        "message": "Late",
+        "annotation": {
+          "schemaVersion": 1,
+          "shapes": []
+        }
+      }
+    },
+    {
+      "name": "general note with drawing",
+      "result": "schema_reject",
+      "body": {
+        "expectedStateRev": 1,
+        "timestampMs": null,
+        "message": "",
+        "annotation": {
+          "schemaVersion": 1,
+          "shapes": [
+            {
+              "type": "arrow",
+              "id": "00000000-0000-4000-8000-000000000001",
+              "stroke": "#20B293",
+              "strokeWidth": 0.006,
+              "opacity": 1,
+              "from": {
+                "x": 0.2,
+                "y": 0.8
+              },
+              "to": {
+                "x": 0.6,
+                "y": 0.4
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "whitespace only",
+      "result": "schema_reject",
+      "body": {
+        "expectedStateRev": 1,
+        "timestampMs": 1,
+        "message": "   ",
+        "annotation": {
+          "schemaVersion": 1,
+          "shapes": []
+        }
+      }
+    },
+    {
+      "name": "duplicate shape IDs",
+      "result": "semantic_reject",
+      "body": {
+        "expectedStateRev": 1,
+        "timestampMs": 12000,
+        "message": "",
+        "annotation": {
+          "schemaVersion": 1,
+          "shapes": [
+            {
+              "type": "arrow",
+              "id": "00000000-0000-4000-8000-000000000001",
+              "stroke": "#20B293",
+              "strokeWidth": 0.006,
+              "opacity": 1,
+              "from": {
+                "x": 0.2,
+                "y": 0.8
+              },
+              "to": {
+                "x": 0.6,
+                "y": 0.4
+              }
+            },
+            {
+              "type": "arrow",
+              "id": "00000000-0000-4000-8000-000000000001",
+              "stroke": "#20B293",
+              "strokeWidth": 0.006,
+              "opacity": 1,
+              "from": {
+                "x": 0.2,
+                "y": 0.8
+              },
+              "to": {
+                "x": 0.6,
+                "y": 0.4
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "rectangle beyond right edge",
+      "result": "semantic_reject",
+      "body": {
+        "expectedStateRev": 1,
+        "timestampMs": 12,
+        "message": "",
+        "annotation": {
+          "schemaVersion": 1,
+          "shapes": [
+            {
+              "type": "rectangle",
+              "id": "00000000-0000-4000-8000-000000000002",
+              "stroke": "#20B293",
+              "strokeWidth": 0.006,
+              "opacity": 1,
+              "x": 0.95,
+              "y": 0.3,
+              "width": 0.2,
+              "height": 0.2
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "ellipse outside picture",
+      "result": "semantic_reject",
+      "body": {
+        "expectedStateRev": 1,
+        "timestampMs": 12,
+        "message": "",
+        "annotation": {
+          "schemaVersion": 1,
+          "shapes": [
+            {
+              "type": "ellipse",
+              "id": "00000000-0000-4000-8000-000000000003",
+              "stroke": "#20B293",
+              "strokeWidth": 0.006,
+              "opacity": 1,
+              "centerX": 0.6,
+              "centerY": 0,
+              "radiusX": 0.1,
+              "radiusY": 0.12
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "collapsed line",
+      "result": "semantic_reject",
+      "body": {
+        "expectedStateRev": 1,
+        "timestampMs": 12,
+        "message": "",
+        "annotation": {
+          "schemaVersion": 1,
+          "shapes": [
+            {
+              "type": "line",
+              "id": "00000000-0000-4000-8000-000000000004",
+              "stroke": "#20B293",
+              "strokeWidth": 0.006,
+              "opacity": 1,
+              "from": {
+                "x": 0.1,
+                "y": 0.1
+              },
+              "to": {
+                "x": 0.1,
+                "y": 0.1
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "collapsed pen",
+      "result": "semantic_reject",
+      "body": {
+        "expectedStateRev": 1,
+        "timestampMs": 12,
+        "message": "",
+        "annotation": {
+          "schemaVersion": 1,
+          "shapes": [
+            {
+              "type": "pen",
+              "id": "00000000-0000-4000-8000-000000000005",
+              "stroke": "#20B293",
+              "strokeWidth": 0.006,
+              "opacity": 1,
+              "points": [
+                {
+                  "x": 0.1,
+                  "y": 0.1
+                },
+                {
+                  "x": 0.1,
+                  "y": 0.1
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "coordinate above one",
+      "result": "schema_reject",
+      "body": {
+        "expectedStateRev": 1,
+        "timestampMs": 12,
+        "message": "",
+        "annotation": {
+          "schemaVersion": 1,
+          "shapes": [
+            {
+              "type": "arrow",
+              "id": "00000000-0000-4000-8000-000000000001",
+              "stroke": "#20B293",
+              "strokeWidth": 0.006,
+              "opacity": 1,
+              "from": {
+                "x": 0.2,
+                "y": 0.8
+              },
+              "to": {
+                "x": 0.6,
+                "y": 1.1
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "client sets identity",
+      "result": "schema_reject",
+      "body": {
+        "expectedStateRev": 1,
+        "timestampMs": 0,
+        "message": "sent",
+        "annotation": {
+          "schemaVersion": 1,
+          "shapes": []
+        },
+        "reviewerSessionId": "supplied-by-client"
+      }
+    },
+    {
+      "name": "unknown schema version",
+      "result": "schema_reject",
+      "body": {
+        "expectedStateRev": 1,
+        "timestampMs": 25,
+        "message": "sent",
+        "annotation": {
+          "schemaVersion": 2,
+          "shapes": []
+        }
+      }
+    }
+  ]
+}
